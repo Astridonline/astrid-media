@@ -1,0 +1,86 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:CG;font-weight:500;src:url(fonts/cormorant-garamond-latin-500-normal.woff2)}
+@font-face{font-family:CG;font-style:italic;font-weight:500;src:url(fonts/cormorant-garamond-latin-500-italic.woff2)}
+@font-face{font-family:IS;font-weight:400;src:url(fonts/instrument-sans-latin-400-normal.woff2)}
+@font-face{font-family:IS;font-weight:600;src:url(fonts/instrument-sans-latin-600-normal.woff2)}
+:root{--ink:#17202B;--cream:#F5EFE6;--muted:#6E6458;--line:#D6CAB8;--sand:#B8A88F;--red:#C8452E}
+body{margin:0;background:#888}
+.sl{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--cream);color:var(--ink);font-family:IS;box-sizing:border-box;margin-bottom:20px}
+.title{font-family:CG;font-weight:500;font-size:92px;line-height:1;text-align:center;margin:0;padding-top:70px}
+.sub{font-size:30px;color:var(--muted);text-align:center;margin-top:18px}
+.src{position:absolute;left:70px;right:70px;bottom:46px;font-size:21px;color:var(--muted);display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+.src b{font-family:CG;font-style:italic;font-weight:500;font-size:52px;color:var(--ink);line-height:.8}
+.grid{position:absolute;left:70px;right:70px;top:350px;height:830px}
+.gl{position:absolute;left:0;right:0;border-top:2px dotted #CDBFA9;font-size:24px;color:var(--muted)}
+.gl span{position:absolute;top:-34px;left:0}
+.row{position:absolute;left:150px;right:0;white-space:normal;display:flex;align-items:center;gap:14px;transform:translateY(-50%);font-size:25px;font-weight:600;letter-spacing:.01em}
+.row .v{font-family:CG;font-weight:500;font-size:38px;min-width:96px}
+.dot{width:16px;height:16px;border-radius:50%;background:var(--ink);flex:none}
+.row .n{color:var(--ink);line-height:1.35;flex:1;min-width:0}
+.row .n i{font-style:normal;color:var(--sand);padding:0 8px}
+.jeans{position:absolute;left:50%;top:330px;transform:translateX(-50%);width:640px;opacity:.11}
+.dark{background:var(--ink);color:var(--cream)}
+.dark .src{color:#B9B0A4}.dark .src b{color:var(--cream)}
+.big{font-family:CG;font-weight:500;font-size:110px;line-height:1.02;margin:0}
+.big i{font-style:italic}
+.bar{position:relative;height:30px;background:rgba(23,32,43,.08);border-radius:15px}
+
+table.st{width:100%;border-collapse:collapse;margin-top:46px;font-size:30px}
+table.st th{font-weight:600;letter-spacing:.1em;font-size:22px;color:var(--muted);text-align:center;padding:0 0 18px;border-bottom:2px solid var(--ink)}
+table.st th:first-child{text-align:left}
+table.st td{padding:22px 0;border-bottom:2px dotted #CDBFA9;text-align:center;font-family:CG;font-size:56px;line-height:1}
+table.st td:first-child{text-align:left;font-family:IS;font-weight:600;font-size:28px;letter-spacing:.04em}
+table.st td.hi{color:var(--red)}
+table.st td.na{color:var(--muted);font-size:40px}
+</style></head><body>
+
+
+<div class="sl dark" id="s1"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px">
+<div style="font-weight:600;letter-spacing:.16em;font-size:28px;color:var(--sand)">SIZES IN MOTION</div>
+<p class="big" style="font-size:124px;margin-top:34px">Your size changed. <i>How many sizes is that?</i></p>
+<p style="font-size:38px;line-height:1.45;color:#CFC6B8;margin-top:50px">Depends on the brand. One size can be 1 inch at one label and 2 inches at another.</p>
+</div><div class="src"><span>Swipe &rarr;</span><b>astrid</b></div></div>
+
+<div class="sl" id="s2"><div style="position:absolute;left:80px;right:80px;top:90px">
+<div style="font-weight:600;letter-spacing:.16em;font-size:26px;color:var(--muted)">HOW FAR APART ARE THE SIZES?</div>
+<p class="big" style="font-size:88px;margin-top:22px">Inches of waist between <i>one size and the next</i></p>
+<table class="st"><tr><th>BRAND</th><th>26 &rarr; 27</th><th>30 &rarr; 31</th><th>32 &rarr; 33</th></tr>
+<tr><td>AGOLDE</td><td>1&Prime;</td><td>1&Prime;</td><td>1&Prime;</td></tr>
+<tr><td>LEVI&rsquo;S</td><td>1&Prime;</td><td>1&frac12;&Prime;</td><td>1&frac12;&Prime;</td></tr>
+<tr><td>GAP</td><td>1&Prime;</td><td>1&frac12;&Prime;</td><td class="hi">2&Prime;</td></tr>
+<tr><td>REFORMATION</td><td>1&Prime;</td><td class="hi">1&frac34;&Prime;</td><td class="na">&mdash;</td></tr>
+<tr><td>MADEWELL</td><td>1&Prime;</td><td class="hi">1&frac34;&Prime;</td><td class="hi">2&Prime;</td></tr>
+</table>
+<p style="font-size:30px;line-height:1.45;color:var(--muted);margin-top:30px">At small sizes, all five step by 1 inch. Higher up, the steps spread out, and not the same way at every brand. (&mdash; = Reformation&rsquo;s regular chart stops at 31.)</p>
+</div><div class="src"><span>Source: each brand&rsquo;s own size chart, body waist (Levi&rsquo;s, Gap, Madewell, Reformation, AGOLDE; charts pulled Oct 2026). Astrid, Dec 2026.</span><b>astrid</b></div></div>
+
+<div class="sl" id="s3"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px 60px">
+<div style="font-weight:600;letter-spacing:.16em;font-size:28px;color:var(--muted)">SAME 2 INCHES</div>
+<p class="big" style="font-size:104px;margin-top:26px">Two sizes at one brand. <i>One size at another.</i></p>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:64px">
+ <div style="border:2px solid var(--ink);padding:40px 34px;background:#fff">
+  <div style="font-weight:600;letter-spacing:.14em;font-size:24px;color:var(--muted)">AGOLDE</div>
+  <div style="font-family:CG;font-size:110px;line-height:1;margin-top:20px">32 &rarr; 34</div>
+  <div style="font-size:28px;color:var(--muted);margin-top:14px">32&frac12;&Prime; to 34&frac12;&Prime; waist</div>
+ </div>
+ <div style="border:2px solid var(--ink);padding:40px 34px;background:var(--ink);color:var(--cream)">
+  <div style="font-weight:600;letter-spacing:.14em;font-size:24px;color:var(--sand)">GAP</div>
+  <div style="font-family:CG;font-size:110px;line-height:1;margin-top:20px">32 &rarr; 33</div>
+  <div style="font-size:28px;color:#CFC6B8;margin-top:14px">33&frac12;&Prime; to 35&frac12;&Prime; waist</div>
+ </div>
+</div>
+<p style="font-size:36px;line-height:1.45;margin-top:50px">Up or down, it works the same way. So &ldquo;one size&rdquo; at your favorite brand isn&rsquo;t one size everywhere.</p>
+</div><div class="src"><span>Source: AGOLDE and Gap size charts, body waist.</span><b>astrid</b></div></div>
+
+<div class="sl dark" id="s4"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px">
+<div style="font-weight:600;letter-spacing:.16em;font-size:28px;color:var(--sand)">WHEN YOUR SIZE CHANGES</div>
+<p class="big" style="font-size:104px;margin-top:34px">Don&rsquo;t move every brand <i>by the same number.</i></p>
+<p style="font-size:40px;line-height:1.45;color:#CFC6B8;margin-top:50px">Measure your waist and hips again. Update them in Astrid once, and we redo the math at every brand.</p>
+</div><div class="src"><span>astridonline.com</span><b>astrid</b></div></div>
+
+<div class="sl" id="s5"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 90px">
+<div style="font-family:CG;font-style:italic;font-weight:500;font-size:190px;line-height:1">astrid</div>
+<p class="big" style="font-size:80px;margin-top:40px">Your size at every brand, <i>whenever it changes.</i></p>
+<p style="font-size:34px;color:var(--muted);margin-top:34px;line-height:1.45">Comment SIZE and we&rsquo;ll DM you yours.</p>
+</div></div>
+</body></html>
