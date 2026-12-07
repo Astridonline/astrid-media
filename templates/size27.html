@@ -1,0 +1,94 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:CG;font-weight:500;src:url(fonts/cormorant-garamond-latin-500-normal.woff2)}
+@font-face{font-family:CG;font-style:italic;font-weight:500;src:url(fonts/cormorant-garamond-latin-500-italic.woff2)}
+@font-face{font-family:IS;font-weight:400;src:url(fonts/instrument-sans-latin-400-normal.woff2)}
+@font-face{font-family:IS;font-weight:600;src:url(fonts/instrument-sans-latin-600-normal.woff2)}
+:root{--ink:#17202B;--cream:#F5EFE6;--muted:#6E6458;--line:#D6CAB8;--sand:#B8A88F;--red:#C8452E}
+body{margin:0;background:#888}
+.sl{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--cream);color:var(--ink);font-family:IS;box-sizing:border-box;margin-bottom:20px}
+.title{font-family:CG;font-weight:500;font-size:92px;line-height:1;text-align:center;margin:0;padding-top:70px}
+.sub{font-size:30px;color:var(--muted);text-align:center;margin-top:18px}
+.src{position:absolute;left:70px;right:70px;bottom:46px;font-size:21px;color:var(--muted);display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+.src b{font-family:CG;font-style:italic;font-weight:500;font-size:52px;color:var(--ink);line-height:.8}
+.grid{position:absolute;left:70px;right:70px;top:350px;height:830px}
+.gl{position:absolute;left:0;right:0;border-top:2px dotted #CDBFA9;font-size:24px;color:var(--muted)}
+.gl span{position:absolute;top:-34px;left:0}
+.row{position:absolute;left:150px;right:0;white-space:normal;display:flex;align-items:center;gap:14px;transform:translateY(-50%);font-size:25px;font-weight:600;letter-spacing:.01em}
+.row .v{font-family:CG;font-weight:500;font-size:38px;min-width:96px}
+.dot{width:16px;height:16px;border-radius:50%;background:var(--ink);flex:none}
+.row .n{color:var(--ink);line-height:1.35;flex:1;min-width:0}
+.row .n i{font-style:normal;color:var(--sand);padding:0 8px}
+.jeans{position:absolute;left:50%;top:330px;transform:translateX(-50%);width:640px;opacity:.11}
+.dark{background:var(--ink);color:var(--cream)}
+.dark .src{color:#B9B0A4}.dark .src b{color:var(--cream)}
+.big{font-family:CG;font-weight:500;font-size:110px;line-height:1.02;margin:0}
+.big i{font-style:italic}
+.bar{position:relative;height:30px;background:rgba(23,32,43,.08);border-radius:15px}
+</style></head><body>
+
+
+<!-- 1 -->
+<div class="sl dark" id="s1"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px">
+<div style="font-weight:600;letter-spacing:.16em;font-size:28px;color:var(--sand)">THE JEAN SIZE INDEX &middot; SIZE 27</div>
+<p class="big" style="font-size:138px;margin-top:34px">What waist are <i>size 27</i> jeans made for?</p>
+<p style="font-size:38px;line-height:1.45;color:#CFC6B8;margin-top:50px">From 26&frac12; to 28&frac12; inches, depending on the brand. And is a 27 a size 4 or a 6?</p>
+</div><div class="src"><span>Swipe &rarr;</span><b>astrid</b></div></div>
+
+<!-- 2 -->
+<div class="sl" id="s2">
+<svg class="jeans" viewBox="0 0 300 420" style="top:360px;width:600px"><path d="M40 0H260L290 410H170L150 155L130 410H10Z" fill="#17202B"/></svg>
+<h1 class="title">The Jean Size Index</h1><div style="text-align:center;font-weight:600;letter-spacing:.16em;font-size:24px;color:var(--muted);margin-top:14px">SIZE 27 VS SIZE 6</div>
+<div class="sub">What waist is each one made for? Same range, different brands.</div>
+<div style="position:absolute;top:290px;left:70px;right:70px;display:flex;justify-content:space-between;font-weight:600;letter-spacing:.12em;font-size:26px">
+<span>SIZE 27 <span style="color:var(--muted);font-weight:400;letter-spacing:0">(waist sizing)</span></span>
+<span style="text-align:right">SIZE 6 <span style="color:var(--muted);font-weight:400;letter-spacing:0">(women&rsquo;s)</span></span></div>
+<div id="g2" style="position:absolute;left:70px;right:70px;top:380px;height:800px"></div>
+<div class="src"><span>Source: each brand's own size chart, body waist (midpoint where a range is given). Selected brands on Astrid, Dec 2026.</span><b>astrid</b></div>
+</div>
+
+<!-- 3 -->
+<div class="sl" id="s3"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px 60px">
+<div style="font-weight:600;letter-spacing:.16em;font-size:28px;color:var(--muted)">SAME TAG, DIFFERENT JEAN</div>
+<p class="big" style="font-size:110px;margin-top:26px">Two size 27s,<br><i>1&frac34;&Prime; apart.</i></p>
+<p style="font-size:36px;line-height:1.45;color:var(--muted);margin-top:24px">Both charts say 27. One is cut for a 26&frac12;&Prime; waist, the other for 28&frac14;&Prime;.</p>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:70px">
+ <div style="border:2px solid var(--ink);padding:40px 34px;background:#fff">
+  <div style="font-weight:600;letter-spacing:.14em;font-size:24px;color:var(--muted)">TOMMY JEANS SIZE 27</div>
+  <div style="font-family:CG;font-size:120px;line-height:1;margin-top:20px">26&frac12;&Prime;</div>
+  <div style="font-size:28px;color:var(--muted);margin-top:10px">waist</div>
+ </div>
+ <div style="border:2px solid var(--ink);padding:40px 34px;background:var(--ink);color:var(--cream)">
+  <div style="font-weight:600;letter-spacing:.14em;font-size:24px;color:var(--sand)">LEVI&rsquo;S SIZE 27</div>
+  <div style="font-family:CG;font-size:120px;line-height:1;margin-top:20px">28&frac14;&Prime;</div>
+  <div style="font-size:28px;color:#CFC6B8;margin-top:10px">waist</div>
+ </div>
+</div>
+<p style="font-size:34px;line-height:1.45;margin-top:50px">Same &ldquo;size,&rdquo; <b>1&frac34; inches</b> apart. In a fitted jean, that&rsquo;s the difference between buttoning and not.</p>
+</div><div class="src"><span>Source: Tommy Jeans women&rsquo;s jeans and Levi&rsquo;s women&rsquo;s size charts, body waist.</span><b>astrid</b></div></div>
+
+<!-- 4 -->
+<div class="sl dark" id="s4"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px">
+<div style="font-weight:600;letter-spacing:.16em;font-size:28px;color:var(--sand)">THE CATCH</div>
+<p class="big" style="font-size:96px;margin-top:34px">Levi&rsquo;s lists a 27 as a 4. But Levi&rsquo;s 27 is cut for <i>28&frac14;&Prime;</i>, and Old Navy&rsquo;s 6 for <i>28&Prime;</i>.</p>
+<p style="font-size:38px;line-height:1.45;color:#CFC6B8;margin-top:50px">A Levi&rsquo;s &ldquo;4&rdquo; is cut bigger than an Old Navy 6. And Tommy Jeans lists its 27 as a 6. A converted size doesn&rsquo;t carry over to another brand.</p>
+</div><div class="src"><span>Source: Levi&rsquo;s, Old Navy and Tommy Jeans size charts, body waist.</span><b>astrid</b></div></div>
+
+<!-- 5 -->
+<div class="sl" id="s5"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 90px">
+<div style="font-family:CG;font-style:italic;font-weight:500;font-size:190px;line-height:1">astrid</div>
+<p class="big" style="font-size:80px;margin-top:40px">Your size at every brand, either system.</p>
+<p style="font-size:34px;color:var(--muted);margin-top:34px;line-height:1.45">Send this to the friend who buys every jean in a 27.<br>Find yours at astridonline.com</p>
+</div></div>
+
+<script>
+const fmt=v=>{const w=Math.floor(v),f=Math.round((v-w)*8)/8;return w+({0:'',0.125:'⅛',0.25:'¼',0.375:'⅜',0.5:'½',0.625:'⅝',0.75:'¾',0.875:'⅞'}[f]||'')+'″'};
+function both(L,R,lo,hi){const H=800,y=v=>H-(v-lo)/(hi-lo)*H;let h='';
+ const nm=ns=>ns.map(n=>`<span style="white-space:nowrap">${n}</span>`).join(' <i style="font-style:normal;color:var(--sand);padding:0 4px">·</i> ');
+ for(let v=Math.ceil(lo*2)/2;v<=hi;v+=0.5){const maj=v%1==0;h+=`<div style="position:absolute;left:0;right:0;top:${y(v)}px;border-top:2px dotted ${maj?'#CDBFA9':'rgba(205,191,169,.45)'}"></div>`;
+  h+=`<div style="position:absolute;left:50%;transform:translate(-50%,-50%);top:${y(v)}px;background:var(--cream);padding:2px 12px;font-family:CG;font-size:${maj?34:28}px;font-weight:500;color:${maj?'var(--ink)':'var(--muted)'}">${fmt(v)}</div>`;}
+ const row=(v,ns,side)=>`<div style="position:absolute;${side=='L'?'right:calc(50% + 64px);text-align:right':'left:calc(50% + 64px)'};width:440px;top:${y(v)}px;transform:translateY(-50%);display:flex;align-items:center;gap:12px;${side=='L'?'flex-direction:row-reverse':''}"><span class="dot"></span><span style="font-size:22px;font-weight:600;line-height:1.35">${nm(ns)} <span style="font-family:CG;font-weight:500;font-size:28px;color:var(--muted)">${side=='L'?'':''}</span></span></div>`;
+ for(const [v,ns] of L)h+=row(v,ns,'L');for(const [v,ns] of R)h+=row(v,ns,'R');
+ document.getElementById('g2').innerHTML=h;}
+both([[26.5,["TOMMY JEANS"]],[27.0,["FRAME","MOTHER","PAIGE","AG","HUDSON","AYR","J.CREW","RALPH LAUREN"]],[27.5,["AGOLDE","CITIZENS","GAP","JOE'S","LUCKY","TRUE RELIGION","TOMMY HILFIGER","QUINCE","VERVET","REFORMATION"]],[28.0,["MADEWELL","BANANA REPUBLIC","KANCAN"]],[28.25,["LEVI'S","WRANGLER"]],[28.5,["SILVER JEANS"]]],
+     [[28.0,["OLD NAVY","EXPRESS","DE:PART","KUT FROM THE KLOTH"]],[28.25,["H&M","HOLLISTER"]],[28.5,["LOFT","UNIVERSAL STANDARD"]],[29.0,["NYDJ"]]],26.2,29.3);
+</script></body></html>
