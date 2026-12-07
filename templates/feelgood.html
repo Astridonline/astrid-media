@@ -1,0 +1,43 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:CG;font-weight:500;src:url(fonts/cormorant-garamond-latin-500-normal.woff2)}
+@font-face{font-family:CG;font-style:italic;font-weight:500;src:url(fonts/cormorant-garamond-latin-500-italic.woff2)}
+@font-face{font-family:IS;font-weight:400;src:url(fonts/instrument-sans-latin-400-normal.woff2)}
+@font-face{font-family:IS;font-weight:600;src:url(fonts/instrument-sans-latin-600-normal.woff2)}
+:root{--ink:#17202B;--cream:#F5EFE6;--muted:#6E6458;--line:#D6CAB8;--sand:#B8A88F;--red:#C8452E}
+body{margin:0;background:#888}
+.sl{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--cream);color:var(--ink);font-family:IS;box-sizing:border-box;margin-bottom:20px}
+.title{font-family:CG;font-weight:500;font-size:92px;line-height:1;text-align:center;margin:0;padding-top:70px}
+.sub{font-size:30px;color:var(--muted);text-align:center;margin-top:18px}
+.src{position:absolute;left:70px;right:70px;bottom:46px;font-size:21px;color:var(--muted);display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+.src b{font-family:CG;font-style:italic;font-weight:500;font-size:52px;color:var(--ink);line-height:.8}
+.grid{position:absolute;left:70px;right:70px;top:350px;height:830px}
+.gl{position:absolute;left:0;right:0;border-top:2px dotted #CDBFA9;font-size:24px;color:var(--muted)}
+.gl span{position:absolute;top:-34px;left:0}
+.row{position:absolute;left:150px;right:0;white-space:normal;display:flex;align-items:center;gap:14px;transform:translateY(-50%);font-size:25px;font-weight:600;letter-spacing:.01em}
+.row .v{font-family:CG;font-weight:500;font-size:38px;min-width:96px}
+.dot{width:16px;height:16px;border-radius:50%;background:var(--ink);flex:none}
+.row .n{color:var(--ink);line-height:1.35;flex:1;min-width:0}
+.row .n i{font-style:normal;color:var(--sand);padding:0 8px}
+.jeans{position:absolute;left:50%;top:330px;transform:translateX(-50%);width:640px;opacity:.11}
+.dark{background:var(--ink);color:var(--cream)}
+.dark .src{color:#B9B0A4}.dark .src b{color:var(--cream)}
+.big{font-family:CG;font-weight:500;font-size:110px;line-height:1.02;margin:0}
+.big i{font-style:italic}
+.bar{position:relative;height:30px;background:rgba(23,32,43,.08);border-radius:15px}
+
+.lbl{font-weight:600;letter-spacing:.16em;font-size:28px}
+.li{display:flex;justify-content:space-between;align-items:baseline;padding:26px 0;border-bottom:2px solid #E2D7C6}
+.li .b{font-size:40px;font-weight:600}
+.li .s{font-family:CG;font-weight:500;font-size:78px;line-height:1}
+
+.note{display:inline-block;border:2px solid var(--line);border-radius:999px;padding:12px 26px;font-size:32px;margin:10px 10px 0 0;background:#fff}
+</style></head><body>
+<div class="sl dark" id="s1"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px 60px"><p class="big" style="font-size:140px;margin-top:26px">Things that feel good at the <i>holidays</i></p></div><div class="src"><span>Swipe &rarr;</span><b>astrid</b></div></div>
+<div class="sl" id="s2"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px 60px"><div class="lbl" style="color:var(--muted)">01</div><p class="big" style="font-size:130px;margin-top:26px">Grandma&rsquo;s familiar couch.</p></div><div class="src"><span>astridonline.com</span><b>astrid</b></div></div>
+<div class="sl" id="s3"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px 60px"><div class="lbl" style="color:var(--muted)">02</div><p class="big" style="font-size:120px;margin-top:26px">The smell of apple pie <i>in the oven.</i></p></div><div class="src"><span>astridonline.com</span><b>astrid</b></div></div>
+<div class="sl" id="s4"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px 60px"><div class="lbl" style="color:var(--muted)">03</div><p class="big" style="font-size:116px;margin-top:26px">Nobody asking why you&rsquo;re <i>still single.</i></p></div><div class="src"><span>astridonline.com</span><b>astrid</b></div></div>
+<div class="sl" id="s5"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px 60px"><div class="lbl" style="color:var(--muted)">04</div><p class="big" style="font-size:116px;margin-top:26px">Nobody commenting on <i>your body</i> at dinner.</p></div><div class="src"><span>astridonline.com</span><b>astrid</b></div></div>
+<div class="sl" id="s6"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px 60px"><div class="lbl" style="color:var(--muted)">05</div><p class="big" style="font-size:104px;margin-top:26px">Jeans that still fit after the <i>second serving</i> of Mom&rsquo;s ham.</p></div><div class="src"><span>astridonline.com</span><b>astrid</b></div></div>
+<div class="sl" id="s7"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px 60px"><div class="lbl" style="color:var(--muted)">06</div><p class="big" style="font-size:120px;margin-top:26px">Knowing your size at <i>every brand.</i></p><p style="font-size:44px;line-height:1.45;margin-top:44px;color:inherit">Even if it changed this year.</p></div><div class="src"><span>astridonline.com</span><b>astrid</b></div></div>
+<div class="sl dark" id="s8"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px 60px"><p class="big" style="font-size:120px;margin-top:26px">Size changed this year? <i>It happens.</i></p><p style="font-size:44px;line-height:1.45;margin-top:44px;color:#CFC6B8">Measure once and see your size at every brand. astridonline.com</p></div><div class="src"><span>astridonline.com</span><b>astrid</b></div></div>
+</body></html>
