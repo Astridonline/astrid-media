@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:CG;font-weight:500;src:url(fonts/cormorant-garamond-latin-500-normal.woff2)}
+@font-face{font-family:CG;font-style:italic;font-weight:500;src:url(fonts/cormorant-garamond-latin-500-italic.woff2)}
+@font-face{font-family:IS;font-weight:400;src:url(fonts/instrument-sans-latin-400-normal.woff2)}
+@font-face{font-family:IS;font-weight:600;src:url(fonts/instrument-sans-latin-600-normal.woff2)}
+:root{--ink:#17202B;--cream:#F5EFE6;--muted:#6E6458;--line:#D6CAB8;--sand:#B8A88F;--red:#C8452E}
+body{margin:0;background:#888}
+.sl{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--cream);color:var(--ink);font-family:IS;box-sizing:border-box;margin-bottom:20px}
+.title{font-family:CG;font-weight:500;font-size:92px;line-height:1;text-align:center;margin:0;padding-top:70px}
+.sub{font-size:30px;color:var(--muted);text-align:center;margin-top:18px}
+.src{position:absolute;left:70px;right:70px;bottom:46px;font-size:21px;color:var(--muted);display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+.src b{font-family:CG;font-style:italic;font-weight:500;font-size:52px;color:var(--ink);line-height:.8}
+.grid{position:absolute;left:70px;right:70px;top:350px;height:830px}
+.gl{position:absolute;left:0;right:0;border-top:2px dotted #CDBFA9;font-size:24px;color:var(--muted)}
+.gl span{position:absolute;top:-34px;left:0}
+.row{position:absolute;left:150px;right:0;white-space:normal;display:flex;align-items:center;gap:14px;transform:translateY(-50%);font-size:25px;font-weight:600;letter-spacing:.01em}
+.row .v{font-family:CG;font-weight:500;font-size:38px;min-width:96px}
+.dot{width:16px;height:16px;border-radius:50%;background:var(--ink);flex:none}
+.row .n{color:var(--ink);line-height:1.35;flex:1;min-width:0}
+.row .n i{font-style:normal;color:var(--sand);padding:0 8px}
+.jeans{position:absolute;left:50%;top:330px;transform:translateX(-50%);width:640px;opacity:.11}
+.dark{background:var(--ink);color:var(--cream)}
+.dark .src{color:#B9B0A4}.dark .src b{color:var(--cream)}
+.big{font-family:CG;font-weight:500;font-size:110px;line-height:1.02;margin:0}
+.big i{font-style:italic}
+.bar{position:relative;height:30px;background:rgba(23,32,43,.08);border-radius:15px}
+
+.lbl{font-weight:600;letter-spacing:.16em;font-size:28px}
+.li{display:flex;justify-content:space-between;align-items:baseline;padding:26px 0;border-bottom:2px solid #E2D7C6}
+.li .b{font-size:40px;font-weight:600}
+.li .s{font-family:CG;font-weight:500;font-size:78px;line-height:1}
+
+.note{display:inline-block;border:2px solid var(--line);border-radius:999px;padding:12px 26px;font-size:32px;margin:10px 10px 0 0;background:#fff}
+.q{background:#fff;border:2px solid var(--line);border-radius:28px;padding:44px 50px;font-size:58px;line-height:1.2;font-weight:600;margin-top:36px}
+.q small{display:block;font-size:26px;letter-spacing:.14em;color:var(--muted);font-weight:600;margin-bottom:18px}
+table.t{width:100%;border-collapse:collapse;margin-top:40px}
+table.t td{padding:20px 0;border-bottom:2px solid #E2D7C6;font-size:40px}
+table.t td.r{text-align:right;font-family:CG;font-weight:500;font-size:56px}
+.dark table.t td{border-color:#2E3946}
+</style></head><body>
+<div class="sl dark" id="s1"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px 60px"><div class="lbl" style="color:var(--sand)">THE JEAN QUESTION EVERYONE SEARCHES</div><div class="q" style="color:var(--ink)"><small>PEOPLE ASK</small>Is a 28 a size 6 or 8?</div><p style="font-size:44px;line-height:1.4;margin-top:50px;color:#CFC6B8">Short answer: usually a 6. Not at every brand.</p></div><div class="src"><span>Swipe &rarr;</span><b>astrid</b></div></div>
+<div class="sl" id="s2"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px 60px"><div class="lbl" style="color:var(--muted)">WHAT BRANDS CALL A SIZE 28</div><p class="big" style="font-size:84px;margin-top:22px">Mostly a 6.</p><table class="t"><tr><td>Gap, AGOLDE, AG, Hudson</td><td class="r">6</td></tr><tr><td>J.Crew, Joe&rsquo;s, Lucky</td><td class="r">6</td></tr><tr><td>Hollister, LOFT</td><td class="r">6 / 28</td></tr><tr><td>Vervet</td><td class="r">7</td></tr><tr><td>Tommy Jeans</td><td class="r">8</td></tr></table></div><div class="src"><span>US size each brand lists next to its 28. Brand size charts, Dec 2026.</span><b>astrid</b></div></div>
+<div class="sl" id="s3"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px 60px"><div class="lbl" style="color:var(--muted)">SAME COMPANY, TWO CHARTS</div><p class="big" style="font-size:84px;margin-top:22px">Two 28s. Two answers.</p><table class="t"><tr><td>Tommy Hilfiger 28</td><td class="r">6 &middot; 28&frac12;&Prime;</td></tr><tr><td>Tommy Jeans 28</td><td class="r">8 &middot; 27&frac12;&Prime;</td></tr></table><p style="font-size:34px;line-height:1.4;margin-top:30px;color:var(--muted)">Same number on the tag. An inch apart in the waist, and two sizes apart in US sizing.</p></div><div class="src"><span>Waist each chart lists for its size 28. Tommy Hilfiger and Tommy Jeans charts, Dec 2026.</span><b>astrid</b></div></div>
+<div class="sl" id="s4"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px 60px"><div class="lbl" style="color:var(--muted)">IF YOUR WAIST IS 28&Prime;</div><p class="big" style="font-size:84px;margin-top:22px">Depends on the brand.</p><table class="t"><tr><td>Old Navy, DE:Part, Kut</td><td class="r">6</td></tr><tr><td>FRAME, MOTHER, PAIGE, AYR</td><td class="r">28</td></tr><tr><td>Madewell, Banana Republic</td><td class="r">27</td></tr><tr><td>Levi&rsquo;s</td><td class="r">27</td></tr></table><p style="font-size:34px;line-height:1.4;margin-top:30px;color:var(--muted)">Levi&rsquo;s lists its 27 (28&frac14;&Prime;) as a US 4.</p></div><div class="src"><span>Size each brand lists for a 28&Prime; waist (Levi&rsquo;s nearest: 28&frac14;&Prime;). Brand charts, Dec 2026.</span><b>astrid</b></div></div>
+<div class="sl dark" id="s5"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px 60px"><p class="big" style="font-size:110px">Skip the <i>conversion.</i></p><p style="font-size:42px;line-height:1.45;margin-top:40px;color:#CFC6B8">Measure your waist and hips once. Astrid shows your size at every brand.</p></div><div class="src"><span>astridonline.com</span><b>astrid</b></div></div>
+</body></html>
