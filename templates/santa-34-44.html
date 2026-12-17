@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:CG;font-weight:500;src:url(fonts/cormorant-garamond-latin-500-normal.woff2)}
+@font-face{font-family:CG;font-style:italic;font-weight:500;src:url(fonts/cormorant-garamond-latin-500-italic.woff2)}
+@font-face{font-family:IS;font-weight:400;src:url(fonts/instrument-sans-latin-400-normal.woff2)}
+@font-face{font-family:IS;font-weight:600;src:url(fonts/instrument-sans-latin-600-normal.woff2)}
+:root{--ink:#17202B;--cream:#F5EFE6;--muted:#6E6458;--line:#D6CAB8;--sand:#B8A88F;--red:#C8452E}
+body{margin:0;background:#888}
+.sl{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--cream);color:var(--ink);font-family:IS;box-sizing:border-box;margin-bottom:20px}
+.title{font-family:CG;font-weight:500;font-size:92px;line-height:1;text-align:center;margin:0;padding-top:70px}
+.sub{font-size:30px;color:var(--muted);text-align:center;margin-top:18px}
+.src{position:absolute;left:70px;right:70px;bottom:46px;font-size:21px;color:var(--muted);display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+.src b{font-family:CG;font-style:italic;font-weight:500;font-size:52px;color:var(--ink);line-height:.8}
+.grid{position:absolute;left:70px;right:70px;top:350px;height:830px}
+.gl{position:absolute;left:0;right:0;border-top:2px dotted #CDBFA9;font-size:24px;color:var(--muted)}
+.gl span{position:absolute;top:-34px;left:0}
+.row{position:absolute;left:150px;right:0;white-space:normal;display:flex;align-items:center;gap:14px;transform:translateY(-50%);font-size:25px;font-weight:600;letter-spacing:.01em}
+.row .v{font-family:CG;font-weight:500;font-size:38px;min-width:96px}
+.dot{width:16px;height:16px;border-radius:50%;background:var(--ink);flex:none}
+.row .n{color:var(--ink);line-height:1.35;flex:1;min-width:0}
+.row .n i{font-style:normal;color:var(--sand);padding:0 8px}
+.jeans{position:absolute;left:50%;top:330px;transform:translateX(-50%);width:640px;opacity:.11}
+.dark{background:var(--ink);color:var(--cream)}
+.dark .src{color:#B9B0A4}.dark .src b{color:var(--cream)}
+.big{font-family:CG;font-weight:500;font-size:110px;line-height:1.02;margin:0}
+.big i{font-style:italic}
+.bar{position:relative;height:30px;background:rgba(23,32,43,.08);border-radius:15px}
+
+.lbl{font-weight:600;letter-spacing:.16em;font-size:28px}
+.li{display:flex;justify-content:space-between;align-items:baseline;padding:26px 0;border-bottom:2px solid #E2D7C6}
+.li .b{font-size:40px;font-weight:600}
+.li .s{font-family:CG;font-weight:500;font-size:78px;line-height:1}
+.li .b small{display:block;font-size:26px;font-weight:400;color:var(--muted);margin-top:6px}
+</style></head><body>
+<div class="sl dark" id="s1"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 100px">
+<p class="big" style="font-size:150px;font-style:italic">Dear Santa,</p>
+<p style="font-family:CG;font-weight:500;font-size:76px;line-height:1.15;margin-top:50px">I&rsquo;m a 12 at one brand and a 16 at another. Here are my jean sizes.</p>
+</div><div class="src"><span>Swipe &rarr;</span><b>astrid</b></div></div>
+<div class="sl" id="s2"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px 80px">
+<div class="lbl" style="color:var(--muted)">ONE BODY &middot; 34&Prime; WAIST &middot; 44&Prime; HIPS</div>
+<p class="big" style="font-size:96px;margin-top:22px">My size at <i>six brands:</i></p>
+<div style="margin-top:34px;border-top:2px solid var(--ink)"><div class="li"><span class="b">Old Navy<small>between sizes</small></span><span class="s">12</span></div><div class="li"><span class="b">Hollister</span><span class="s">14 / 32</span></div><div class="li"><span class="b">NYDJ<small>fits my waist, roomier in the hips</small></span><span class="s">16</span></div><div class="li"><span class="b">Abercrombie</span><span class="s">31 Curve Love</span></div><div class="li"><span class="b">Levi&rsquo;s<small>between sizes</small></span><span class="s">32</span></div><div class="li"><span class="b">FRAME<small>fits my hips, gap at the waist</small></span><span class="s">34</span></div></div>
+</div><div class="src"><span>Astrid&rsquo;s best match for a 34&Prime; waist and 44&Prime; hips at each brand, from brand size charts, Dec 2026.</span><b>astrid</b></div></div>
+<div class="sl" id="s3"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px 60px">
+<div class="lbl" style="color:var(--muted)">P.S.</div>
+<p class="big" style="font-size:112px;margin-top:26px">A 12, a 14, a 16. <i>A 31, a 32, a 34.</i></p>
+<p style="font-size:42px;line-height:1.45;margin-top:50px">Same body every time. At Old Navy and Levi&rsquo;s I&rsquo;m between sizes, and FRAME leaves a gap at the waist. That&rsquo;s the cut, not me. Send this to whoever&rsquo;s buying your jeans this year.</p>
+</div><div class="src"><span>astridonline.com</span><b>astrid</b></div></div>
+<div class="sl dark" id="s4"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 90px">
+<p class="big" style="font-size:96px">Dear Santa, <i>just check Astrid.</i></p>
+<div style="font-family:CG;font-style:italic;font-weight:500;font-size:170px;line-height:1;margin-top:60px">astrid</div>
+<p style="font-size:38px;color:#CFC6B8;margin-top:30px">Your size at every brand &middot; astridonline.com</p></div></div>
+</body></html>
