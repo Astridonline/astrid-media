@@ -1,0 +1,78 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:CG;font-weight:500;src:url(fonts/cormorant-garamond-latin-500-normal.woff2)}
+@font-face{font-family:CG;font-style:italic;font-weight:500;src:url(fonts/cormorant-garamond-latin-500-italic.woff2)}
+@font-face{font-family:IS;font-weight:400;src:url(fonts/instrument-sans-latin-400-normal.woff2)}
+@font-face{font-family:IS;font-weight:600;src:url(fonts/instrument-sans-latin-600-normal.woff2)}
+:root{--ink:#17202B;--cream:#F5EFE6;--muted:#6E6458;--line:#D6CAB8;--sand:#B8A88F;--red:#C8452E}
+body{margin:0;background:#888}
+.sl{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--cream);color:var(--ink);font-family:IS;box-sizing:border-box;margin-bottom:20px}
+.title{font-family:CG;font-weight:500;font-size:92px;line-height:1;text-align:center;margin:0;padding-top:70px}
+.sub{font-size:30px;color:var(--muted);text-align:center;margin-top:18px}
+.src{position:absolute;left:70px;right:70px;bottom:46px;font-size:21px;color:var(--muted);display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+.src b{font-family:CG;font-style:italic;font-weight:500;font-size:52px;color:var(--ink);line-height:.8}
+.grid{position:absolute;left:70px;right:70px;top:350px;height:830px}
+.gl{position:absolute;left:0;right:0;border-top:2px dotted #CDBFA9;font-size:24px;color:var(--muted)}
+.gl span{position:absolute;top:-34px;left:0}
+.row{position:absolute;left:150px;right:0;white-space:normal;display:flex;align-items:center;gap:14px;transform:translateY(-50%);font-size:25px;font-weight:600;letter-spacing:.01em}
+.row .v{font-family:CG;font-weight:500;font-size:38px;min-width:96px}
+.dot{width:16px;height:16px;border-radius:50%;background:var(--ink);flex:none}
+.row .n{color:var(--ink);line-height:1.35;flex:1;min-width:0}
+.row .n i{font-style:normal;color:var(--sand);padding:0 8px}
+.jeans{position:absolute;left:50%;top:330px;transform:translateX(-50%);width:640px;opacity:.11}
+.dark{background:var(--ink);color:var(--cream)}
+.dark .src{color:#B9B0A4}.dark .src b{color:var(--cream)}
+.big{font-family:CG;font-weight:500;font-size:110px;line-height:1.02;margin:0}
+.big i{font-style:italic}
+.bar{position:relative;height:30px;background:rgba(23,32,43,.08);border-radius:15px}
+.cardrow{display:flex;justify-content:space-between;align-items:baseline;padding:22px 0;border-bottom:2px solid #D6CAB8;font-size:34px}
+.cardrow .v{font-family:CG;font-size:58px}
+.dark .cardrow{border-color:#3A4552}
+</style></head><body>
+<div class="sl dark" id="s1"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px">
+<div style="font-weight:600;letter-spacing:.16em;font-size:28px;color:var(--sand)">THE JEAN SIZE INDEX &middot; EXPLAINED</div>
+<p class="big" style="font-size:132px;margin-top:34px">Is your 24 a <i>waist size</i> or a <i>women&rsquo;s size?</i></p>
+<p style="font-size:38px;line-height:1.45;color:#CFC6B8;margin-top:50px">Same number on the tag. One is made for a 24&Prime; waist. The other for about 47&Prime;.</p>
+</div><div class="src"><span>Swipe &rarr;</span><b>astrid</b></div></div>
+
+<div class="sl" id="s2"><div style="position:absolute;left:80px;right:80px;top:90px">
+<div style="font-weight:600;letter-spacing:.16em;font-size:26px;color:var(--muted)">TWO SIZING SYSTEMS, ONE NUMBER</div>
+<p class="big" style="font-size:84px;margin-top:20px">A size 24 is cut for&hellip;</p>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px">
+<div style="border:2px solid var(--ink);padding:34px 30px;background:#fff">
+<div style="font-weight:600;letter-spacing:.14em;font-size:22px;color:var(--muted)">WAIST SIZING</div>
+<div style="font-family:CG;font-size:130px;line-height:1;margin-top:16px">24&Prime;</div>
+<p style="font-size:28px;line-height:1.45;color:var(--muted);margin:18px 0 0">FRAME, AG, MOTHER, PAIGE, Hudson, AYR, J.Crew</p></div>
+<div style="border:2px solid var(--ink);padding:34px 30px;background:var(--ink);color:var(--cream)">
+<div style="font-weight:600;letter-spacing:.14em;font-size:22px;color:var(--sand)">WOMEN&rsquo;S SIZING</div>
+<div style="font-family:CG;font-size:130px;line-height:1;margin-top:16px">46&ndash;49&Prime;</div>
+<p style="font-size:28px;line-height:1.45;color:#CFC6B8;margin:18px 0 0">Old Navy, H&amp;M, Torrid, Universal Standard</p></div>
+</div>
+<p style="font-size:36px;line-height:1.45;margin-top:50px">Same tag. More than <b>22 inches</b> apart.</p>
+</div><div class="src"><span>Source: each brand&rsquo;s own size chart, body waist. Old Navy 24 = 46&#8541;&Prime;, H&amp;M 46&frac14;&ndash;49&Prime;, Torrid 46&ndash;48&Prime;, Universal Standard 47&ndash;49&Prime;.</span><b>astrid</b></div></div>
+
+<div class="sl" id="s3"><div style="position:absolute;left:80px;right:80px;top:90px">
+<div style="font-weight:600;letter-spacing:.16em;font-size:26px;color:var(--muted)">EVEN WAIST SIZES DON&rsquo;T AGREE</div>
+<p class="big" style="font-size:84px;margin-top:20px">Two 24s, <i>1&frac34;&Prime; apart.</i></p>
+<div style="margin-top:40px;border-top:2px solid #D6CAB8">
+<div class="cardrow"><span>Tommy Jeans</span><span class="v">23&frac12;&Prime;</span></div>
+<div class="cardrow"><span>FRAME, AG, MOTHER</span><span class="v">24&Prime;</span></div>
+<div class="cardrow"><span>Gap, AGOLDE, Reformation</span><span class="v">24&frac12;&Prime;</span></div>
+<div class="cardrow"><span>Madewell, Banana Republic</span><span class="v">25&Prime;</span></div>
+<div class="cardrow"><span>Levi&rsquo;s</span><span class="v">25&frac14;&Prime;</span></div>
+</div>
+<p style="font-size:34px;line-height:1.45;margin-top:40px;color:var(--muted)">In a fitted jean, 1&frac34; inches is a lot.</p>
+</div><div class="src"><span>Source: each brand&rsquo;s own size chart, body waist for a size 24.</span><b>astrid</b></div></div>
+
+<div class="sl dark" id="s4"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px 60px">
+<div style="font-weight:600;letter-spacing:.16em;font-size:28px;color:var(--sand)">HOW TO TELL</div>
+<p class="big" style="font-size:96px;margin-top:26px">Check the inches, <i>not the number.</i></p>
+<p style="font-size:38px;line-height:1.5;color:#CFC6B8;margin-top:44px">Sizes like 24, 25, 26&hellip; up to the 30s are usually waist sizes. Sizes that keep going past 30, or end in W, are usually women&rsquo;s sizes. The brand&rsquo;s size chart tells you for sure.</p>
+</div><div class="src"><span>It&rsquo;s the brand&rsquo;s system, not you.</span><b>astrid</b></div></div>
+
+<div class="sl" id="s5"><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 90px">
+<p class="big" style="font-size:104px">Know your size <i>at every brand.</i></p>
+<p style="font-size:40px;margin-top:40px;color:var(--muted)">Put in your waist and hips once. 42 brands. Free.</p>
+<div style="font-family:CG;font-style:italic;font-weight:500;font-size:140px;line-height:1;margin-top:60px">astrid</div>
+<p style="font-size:34px;margin-top:20px">astridonline.com</p>
+</div></div>
+</body></html>
