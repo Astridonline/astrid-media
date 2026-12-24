@@ -1,0 +1,56 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:CG;font-weight:500;src:url(fonts/cormorant-garamond-latin-500-normal.woff2)}
+@font-face{font-family:CG;font-style:italic;font-weight:500;src:url(fonts/cormorant-garamond-latin-500-italic.woff2)}
+@font-face{font-family:IS;font-weight:400;src:url(fonts/instrument-sans-latin-400-normal.woff2)}
+@font-face{font-family:IS;font-weight:600;src:url(fonts/instrument-sans-latin-600-normal.woff2)}
+:root{--ink:#17202B;--cream:#F5EFE6;--muted:#6E6458;--sand:#B8A88F;--red:#C8452E}
+body{margin:0;background:#888}
+.sl{width:1080px;height:1920px;position:relative;overflow:hidden;background:var(--cream);color:var(--ink);font-family:IS;box-sizing:border-box;margin-bottom:20px}
+.dark{background:var(--ink);color:var(--cream)}
+.in{position:absolute;inset:0;padding:260px 90px 0;display:flex;flex-direction:column}
+.lbl{font-weight:600;letter-spacing:.16em;font-size:30px;color:var(--sand)}
+.big{font-family:CG;font-weight:500;font-size:128px;line-height:1.02;margin:24px 0 0}
+.big i{font-style:italic}
+.p{font-size:44px;line-height:1.4;margin-top:40px;color:#CFC6B8}
+.cream .p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:4px 40px;margin-top:50px;font-size:38px;font-weight:600}
+.grid div{padding:12px 0;border-bottom:2px solid #2E3946}
+table{width:100%;border-collapse:collapse;margin-top:50px}
+td{padding:22px 0;border-bottom:2px solid #E2D7C6;font-size:44px}
+td.r{text-align:right;font-family:CG;font-weight:500;font-size:68px}
+tr.hi td{color:var(--red)}
+.src{position:absolute;left:90px;right:90px;bottom:300px;font-size:26px;color:var(--muted);display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+.dark .src{color:#B9B0A4}
+.src b{font-family:CG;font-style:italic;font-weight:500;font-size:60px;color:inherit;line-height:.8}
+.dark .src b{color:var(--cream)}.cream .src b{color:var(--ink)}
+.hide{visibility:hidden}
+</style></head><body>
+
+<!-- Story -->
+<div class="sl dark" id="s1"><div class="in"><div class="lbl">NEW ON ASTRID</div><p class="big">15 new brands.<br><i>63 live now.</i></p>
+<div class="grid"><div>Boyish</div><div>Calvin Klein</div><div>Everlane</div><div>Free Assembly</div><div>Lane Bryant</div><div>Lee</div><div>Levi Strauss Signature</div><div>Mango</div><div>PacSun</div><div>Pistola</div><div>Rails</div><div>Still Here</div><div>Triarchy</div><div>Universal Thread</div><div>Vero Moda</div></div>
+<p class="p">Enter your waist and hips once. See your size at every one.</p></div>
+<div class="src"><span>astridonline.com</span><b>astrid</b></div></div>
+
+<!-- Reel frames -->
+<div class="sl dark" id="s2"><div class="in" style="justify-content:center;padding-top:0;padding-bottom:200px"><div class="lbl">15 BRANDS JUST WENT LIVE</div><p class="big">One waist: 32&Prime;.<br><i>What size is it?</i></p></div><div class="src"><span>Hips 43&Prime;. Each brand&rsquo;s own size chart.</span><b>astrid</b></div></div>
+
+<div class="sl cream" id="s3"><div class="in"><div class="lbl" style="color:var(--muted)">32&Prime; WAIST &middot; 43&Prime; HIPS</div><p class="big" style="font-size:104px">Size 30?</p>
+<table><tr><td>Boyish</td><td class="r">30</td></tr><tr><td>PacSun</td><td class="r">30</td></tr><tr class="hide"><td>Everlane</td><td class="r">31</td></tr><tr class="hide"><td>Rails</td><td class="r">31</td></tr><tr class="hide"><td>Triarchy</td><td class="r">32</td></tr><tr class="hide"><td>Calvin Klein</td><td class="r">32</td></tr><tr class="hide"><td>Vero Moda</td><td class="r">34</td></tr></table></div>
+<div class="src"><span>Size each brand&rsquo;s chart gives for a 32&Prime; waist, 43&Prime; hips. Dec 2026.</span><b>astrid</b></div></div>
+
+<div class="sl cream" id="s4"><div class="in"><div class="lbl" style="color:var(--muted)">32&Prime; WAIST &middot; 43&Prime; HIPS</div><p class="big" style="font-size:104px">Or 31?</p>
+<table><tr><td>Boyish</td><td class="r">30</td></tr><tr><td>PacSun</td><td class="r">30</td></tr><tr><td>Everlane</td><td class="r">31</td></tr><tr><td>Rails</td><td class="r">31</td></tr><tr class="hide"><td>Triarchy</td><td class="r">32</td></tr><tr class="hide"><td>Calvin Klein</td><td class="r">32</td></tr><tr class="hide"><td>Vero Moda</td><td class="r">34</td></tr></table></div>
+<div class="src"><span>Size each brand&rsquo;s chart gives for a 32&Prime; waist, 43&Prime; hips. Dec 2026.</span><b>astrid</b></div></div>
+
+<div class="sl cream" id="s5"><div class="in"><div class="lbl" style="color:var(--muted)">32&Prime; WAIST &middot; 43&Prime; HIPS</div><p class="big" style="font-size:104px">Or 34?</p>
+<table><tr><td>Boyish</td><td class="r">30</td></tr><tr><td>PacSun</td><td class="r">30</td></tr><tr><td>Everlane</td><td class="r">31</td></tr><tr><td>Rails</td><td class="r">31</td></tr><tr><td>Triarchy</td><td class="r">32</td></tr><tr><td>Calvin Klein</td><td class="r">32</td></tr><tr class="hi"><td>Vero Moda</td><td class="r">34</td></tr></table></div>
+<div class="src"><span>Size each brand&rsquo;s chart gives for a 32&Prime; waist, 43&Prime; hips. Dec 2026.</span><b>astrid</b></div></div>
+
+<div class="sl cream" id="s6"><div class="in"><div class="lbl" style="color:var(--muted)">SAME BODY, NUMBER SIZES</div><p class="big" style="font-size:104px">10 to 16.</p>
+<table><tr><td>Lane Bryant (Curvy)</td><td class="r">10</td></tr><tr><td>Mango</td><td class="r">12</td></tr><tr><td>Free Assembly</td><td class="r">12</td></tr><tr><td>Universal Thread</td><td class="r">14</td></tr><tr><td>Levi Strauss Signature</td><td class="r">14</td></tr><tr class="hi"><td>Lee</td><td class="r">16</td></tr></table>
+<p class="p" style="margin-top:50px">Same waist. Same hips. The size depends on the brand.</p></div>
+<div class="src"><span>Size each brand&rsquo;s chart gives for a 32&Prime; waist, 43&Prime; hips. Dec 2026.</span><b>astrid</b></div></div>
+
+<div class="sl dark" id="s7"><div class="in" style="justify-content:center;padding-top:0;padding-bottom:200px"><p class="big">Know your size<br><i>at 63 brands.</i></p><p class="p">Measure your waist and hips once. Astrid shows your size at every brand.</p></div><div class="src"><span>astridonline.com</span><b>astrid</b></div></div>
+</body></html>
